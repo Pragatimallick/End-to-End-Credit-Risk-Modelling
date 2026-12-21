@@ -23,8 +23,11 @@ from sklearn.metrics import (
     classification_report
 )
 
-base_path = "C:/Users/praga/Downloads/Credit_risk_project/"
-df = pd.read_csv(base_path + "pd_modeling_dataset.csv")
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = BASE_DIR / "data" / "processed"
+df = pd.read_csv(DATA_DIR / "pd_modeling_dataset.csv")
 print("=" * 65)
 print("=" * 65)
 print("\nDataset shape:", df.shape)

@@ -1,7 +1,10 @@
 import pandas as pd
 import numpy as np
-base_path = "C:/Users/praga/Downloads/Credit_risk_project/"
-data = pd.read_csv(base_path + "pd_modeling_dataset.csv")
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = BASE_DIR / "data" / "processed"
+data = pd.read_csv(DATA_DIR / "pd_modeling_dataset.csv")
 print("=" * 60)
 print("FEATURE VALIDATION REPORT")
 print("=" * 60)

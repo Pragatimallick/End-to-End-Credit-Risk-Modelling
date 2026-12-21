@@ -1,10 +1,12 @@
 import pandas as pd
 import numpy as np
+from pathlib import Path
 
-base_path = "C:/Users/praga/Downloads/Credit_risk_project/"
-customers = pd.read_csv(base_path + "customers_clean.csv")
-loans = pd.read_csv(base_path + "loans_clean_corrected.csv")
-macro = pd.read_csv(base_path + "macroeconomic_clean.csv")
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = BASE_DIR / "data" / "processed"
+customers = pd.read_csv(DATA_DIR / "customers_clean.csv")
+loans = pd.read_csv(DATA_DIR / "loans_clean_corrected.csv")
+macro = pd.read_csv(DATA_DIR / "macroeconomic_clean.csv")
 loans["loan_origination_date"] = pd.to_datetime(loans["loan_origination_date"], errors="coerce")
 macro["month"] = pd.to_datetime(macro["month"], errors="coerce")
 print("Customers:", customers.shape)

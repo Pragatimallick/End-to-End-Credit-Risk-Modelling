@@ -1,7 +1,9 @@
 import pandas as pd
 import numpy as np
+from pathlib import Path
 
-file_path = "C:/Users/praga/Downloads/Credit_risk_project/synthetic_credit_risk_project_dataset.xlsx"
+BASE_DIR = Path(__file__).resolve().parent.parent
+file_path = BASE_DIR / "data" / "raw" / "synthetic_credit_risk_project_dataset.xlsx"
 loans = pd.read_excel(file_path, sheet_name = "Loans")
 loans_clean = loans.copy()
 loans_clean = loans_clean.drop_duplicates()
