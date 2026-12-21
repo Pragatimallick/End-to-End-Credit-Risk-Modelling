@@ -224,6 +224,7 @@ __marimo__/
 
 # Project datasets
 data/raw/*
+!data/raw/README.md
 data/processed/*.csv
 data/processed/*.xlsx
 
