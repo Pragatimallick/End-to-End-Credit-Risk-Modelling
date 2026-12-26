@@ -77,6 +77,79 @@ To build a practical credit risk analytics framework that combines statistical a
 
 **Project status:** Ongoing development
 
+---
+
+## Technology Stack
+
+- **Programming:** Python
+- **Machine Learning:** Scikit-learn
+- **Data Analysis:** Pandas, NumPy
+- **Database:** SQLite, SQL
+- **Visualisation:** Power BI
+- **Development Environment:** VS Code
+- **Version Control:** Git and GitHub
+
+## Machine Learning Models
+
+Two classification models were developed to predict loan default probability:
+
+1. Logistic Regression
+2. Random Forest
+
+Logistic Regression was selected as the leading model based on its test performance.
+
+| Metric | Logistic Regression |
+|---|---:|
+| Accuracy | 80.11% |
+| Precision | 46.61% |
+| Recall | 51.80% |
+| F1-score | 49.07% |
+| ROC-AUC | 74.88% |
+| Brier Score | 0.1260 |
+
+The model uses a classification threshold of 0.20.
+
+## Portfolio Risk Analysis
+
+The trained model was integrated with SQLite to generate predicted default probabilities for 6,500 loans.
+
+- Total loans scored: 6,500
+- Average predicted PD: 18.16%
+- High Risk loans: 1,984
+- Medium Risk loans: 2,430
+- Low Risk loans: 2,086
+- Total portfolio exposure: ₹1,619.65 million
+- Illustrative expected loss: ₹272.83 million
+
+## Expected Loss Methodology
+
+Illustrative expected loss is calculated using:
+
+Expected Loss = PD × EAD × LGD
+
+A fixed LGD assumption of 70% is used for portfolio-level illustrative estimates. This assumption is based on the observed average LGD of 69.89% among defaulted loans.
+
+This is an illustrative approach and not a separately trained LGD model or regulatory Expected Credit Loss calculation.
+
+## Power BI Dashboard
+
+The Power BI dashboard includes:
+
+- Executive portfolio overview
+- Portfolio risk analysis
+- Credit risk and stress testing
+- Predicted PD and portfolio risk monitoring
+
+The final dashboard monitors loan distribution, predicted default probability, expected losses, loan grades and portfolio exposure across risk categories.
+
+## Project Limitations
+
+- The project uses a synthetic credit risk dataset.
+- Model performance on synthetic data does not establish real-world predictive performance.
+- Predicted probabilities and risk categories require validation using real-world lending data before operational deployment.
+- The fixed LGD assumption is illustrative.
+- The model is a prototype for credit risk analytics and portfolio monitoring.
+
 
 
 
