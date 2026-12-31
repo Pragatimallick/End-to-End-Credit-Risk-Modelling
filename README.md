@@ -182,7 +182,7 @@ End-to-End-Credit-Risk-Modelling/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-
+```
 8. Limitations
 - Synthetic Dataset: The project uses synthetic customer, loan, repayment and macroeconomic data. It may not fully represent actual borrower behaviour or real-world lending conditions.
 - Model Generalisation: Performance on synthetic data does not guarantee predictive accuracy on real-world lending portfolios.
