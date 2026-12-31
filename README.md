@@ -183,21 +183,17 @@ End-to-End-Credit-Risk-Modelling/
 ├── requirements.txt
 └── .gitignore
 
-## **8. Limitations**
-
-- **Synthetic Dataset:** The project uses synthetic customer, loan, repayment and macroeconomic data. It may not fully represent actual borrower behaviour or real-world lending conditions.
-- **Model Generalisation:** Performance on synthetic data does not guarantee predictive accuracy on real-world lending portfolios.
-- **Probability Calibration:** Predicted default probabilities require further calibration and validation using representative lending data.
-- **LGD Estimation:** Expected Loss calculations use a fixed LGD assumption of 70%, rather than a separately trained and validated LGD model.
-- **Economic Stress Testing:** Results depend on the assumptions and hypothetical economic scenarios used and may not capture every source of macroeconomic risk.
-- **Model Explainability:** Further analysis using techniques such as SHAP and feature importance is required to improve model interpretability.
-- **Data and Model Governance:** Production-level security, access controls, audit trails, fairness monitoring and regulatory validation require further development.
-- **Deployment:** The application is an analytical prototype and requires additional testing, monitoring and infrastructure improvements before production deployment.
-
-## **Project Progress**
-
-### **Completed**
-
+8. Limitations
+- Synthetic Dataset: The project uses synthetic customer, loan, repayment and macroeconomic data. It may not fully represent actual borrower behaviour or real-world lending conditions.
+- Model Generalisation: Performance on synthetic data does not guarantee predictive accuracy on real-world lending portfolios.
+- Probability Calibration: Predicted default probabilities require further calibration and validation using representative lending data.
+- LGD Estimation: Expected Loss calculations use a fixed LGD assumption of 70%, rather than a separately trained and validated LGD model.
+- Economic Stress Testing: Results depend on the assumptions and hypothetical economic scenarios used and may not capture every source of macroeconomic risk.
+- Model Explainability: Further analysis using techniques such as SHAP and feature importance is required to improve model interpretability.
+- Data and Model Governance: Production-level security, access controls, audit trails, fairness monitoring and regulatory validation require further development.
+- Deployment: The application is an analytical prototype and requires additional testing, monitoring and infrastructure improvements before production deployment.
+Project Progress
+Completed
 - [x] GitHub repository setup and project structure.
 - [x] Data cleaning and quality assessment using Python and Pandas.
 - [x] Exploratory Data Analysis.
@@ -218,18 +214,14 @@ End-to-End-Credit-Risk-Modelling/
 - [x] Borrower-level risk migration analysis.
 - [x] Credit risk alerts and downloadable reports.
 - [x] Historical portfolio PD trend visualisation.
-
-### **In Progress**
-
+In Progress
 - [ ] Integration of Streamlit modelling outputs with SQLite.
 - [ ] Historical portfolio exposure trend monitoring.
 - [ ] Further historical snapshot validation.
 - [ ] Model refinement and probability calibration.
 - [ ] Advanced portfolio monitoring and risk analytics.
 - [ ] End-to-end workflow integration.
-
-### **Upcoming**
-
+Upcoming
 - [ ] Economic scenario sensitivity analysis within Streamlit.
 - [ ] Advanced PD and Expected Loss scenario analysis.
 - [ ] Model interpretation and business recommendations.
